@@ -8,7 +8,7 @@ Das System kann Gruppen unabhängig voneinander verwalten und Stimmungsbilder ko
 
 Abstimmung in einer Gruppe erfolgt über einen speziellen Link. So ermittelt https://stimmungskurve.de/qqh57 die Stimmung in Bonn.
 
-## Plan für die weitere Entwicklung
+## Weiterentwicklung
 
 Stimmungskurve wurde als Projekt für den eigenen Bedarf entwickelt. Es ist als Einstieg in die systematische Erfassung der Zufriedenheit von Teams gedacht. Es deckt den Grundbedarf erst einmal ab, aber Erweiterungen sind natürlich denkbar: Gestaltungsmöglichkeiten oder eigene Fragen für Gruppen, Teilen von Stimmungen oder Erinnerungen per Email.
 
