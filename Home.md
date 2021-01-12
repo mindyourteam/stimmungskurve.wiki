@@ -12,6 +12,8 @@ Abstimmung in einer Gruppe erfolgt über einen speziellen Link. So ermittelt htt
 
 Stimmungskurve wurde als Projekt für den eigenen Bedarf entwickelt. Es ist als Einstieg in die systematische Erfassung der Zufriedenheit von Teams gedacht. Es deckt den Grundbedarf erst einmal ab, aber Erweiterungen sind natürlich denkbar: Gestaltungsmöglichkeiten oder eigene Fragen für Gruppen, Teilen von Stimmungen oder Erinnerungen per Email.
 
+Ideen für Erweiterungen und Fehlermeldungen werden [in Github](/mindyourteam/stimmungskurve/issues) gesammelt und bearbeitet.
+
 ## Lizenz
 
 Dies ist freie Software, lizensiert unter der GNU GENERAL PUBLIC LICENSE, Version 3.
