@@ -6,7 +6,7 @@ Für Teilnehmer:innen ist das Abgeben der Stimmung ohne Anmeldung möglich. Zus�
 
 Das System kann Gruppen unabhängig voneinander verwalten und Stimmungsbilder komplett getrennt für die einzelnen Gruppen ermitteln. Um eine eigene Gruppe anzulegen oder die eigenen Gruppen zu verwalten, ist eine Anmeldung erforderlich.
 
-Abstimmung in einer Gruppe erfolgt über einen speziellen Link. So ermittelt https://stimmungskurve.de/qqh57 die Stimmung in Bonn.
+Abstimmung in einer Gruppe erfolgt über einen speziellen Link. So ermittelt https://stimmungskurve.de/bonn die Stimmung in Bonn. Weil es so schon klingt, gibt es zusätzlich das kürzere Format https://stimmung.in/bonn
 
 ## Weiterentwicklung
 
